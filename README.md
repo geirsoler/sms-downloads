@@ -41,8 +41,6 @@ SMS offers a **60-day evaluation from your first launch**. Updates and reinstall
 - A valid license removes these reminders.
 - Active beta testers receive a complimentary license from the developer.
 
-License purchases help cover development and running costs. Please consider buying a license if SMS is useful to you.
-
 ## Beta Testing and Feedback
 
 Feedback on usability, audio quality, stability, and unexpected use cases is welcome.
