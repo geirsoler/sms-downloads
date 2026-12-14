@@ -60,7 +60,7 @@ Join the SMS community on Discord to share feedback and report issues. Discord m
 
 SMS includes third-party software with its own licences. Original notices and replacement rights are included with the application.
 
-[Third-party source material](https://github.com/geirsoler/sms-downloads/releases/tag/third-party-sources-2026-12-14) is published separately and reused across compatible app versions. It includes sources, build information and checksums. **You do not need these files to install or use SMS.** Each app release identifies its matching source set; source releases are not application updates.
+[Third-party source material](https://github.com/geirsoler/sms-downloads/releases/tag/third-party-sources-2026-12-14) is published separately and reused across compatible app versions. It includes complete individual source archives, build information and checksums. [Browse the component contents](https://github.com/geirsoler/sms-downloads/blob/main/SOURCE_CONTENTS.md). No split files or joining steps. **You do not need these files to install or use SMS.** Each app release identifies its matching source set; source releases are not application updates.
 
 ## Links
 
