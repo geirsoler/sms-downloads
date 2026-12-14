@@ -11,9 +11,9 @@ Master a single recording or process related files consistently, using automatic
 | Version | Availability |
 |---|---|
 | **Official release** | Coming later |
-| **Public beta** | Check [Releases](https://github.com/geirsoler/sms-downloads/releases) for available builds marked **Pre-release** |
+| **Beta installer** | Not published in this repository yet |
 
-Beta versions are for testing and may contain bugs. If no releases are listed, no download has been published yet.
+Beta versions are for testing and may contain bugs. Choose an **SMS application** release and download its `-Windows-x64-Setup.exe` asset. Releases named **Third-party sources** contain library source code, not an installer.
 
 ## Installation and Updates
 
@@ -58,7 +58,9 @@ Join the SMS community on Discord to share feedback and report issues. Discord m
 
 ## Third-Party Components
 
-SMS includes third-party software with its own licenses. See the notices and source information included with the application and any accompanying release assets.
+SMS includes third-party software with its own licences. Original notices and replacement rights are included with the application.
+
+[Third-party source material](https://github.com/geirsoler/sms-downloads/releases/tag/third-party-sources-2026-12-14) is published separately and reused across compatible app versions. It includes sources, build information and checksums. **You do not need these files to install or use SMS.** Each app release identifies its matching source set; source releases are not application updates.
 
 ## Links
 
